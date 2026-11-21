@@ -28,7 +28,7 @@ A C++ semantic product search engine with exact and IVF search, metadata filteri
 | Area | Tools |
 | :--- | :--- |
 | Languages | C++ · Python · TypeScript · JavaScript · Swift |
-| Backend & data | FastAPI · SQLAlchemy · SQLite |
+| Backend & data | FastAPI · SQLAlchemy · SQLite · PostgreSQL |
 | AI & retrieval | LangChain · LangGraph · Qdrant |
 | Web apps | Next.js · Streamlit |
 | Native apps | SwiftUI · App Intents |
