@@ -21,7 +21,7 @@ A C++ semantic product search engine with exact and IVF search, metadata filteri
 | :--- | :--- |
 | **[Repo QA Agent](https://github.com/zaid-brk/repo-qa-agent)** | Ask questions about a GitHub repository and get answers with source citations. Combines retrieval with a multi-hop agent and a **50-question evaluation harness**.<br/><sub>Python · FastAPI · LangChain · Qdrant · Next.js</sub> |
 | **[Injection Redteam](https://github.com/zaid-brk/injection-redteam)** | A defensive prompt-injection testing framework with **42 attacks across 6 categories**, attack-success benchmarking, and layered defenses.<br/><sub>Python · Defensive AI security</sub> |
-| **[Catalog Search](https://github.com/zaid-brk/catalog-search)** | A C++ vector search engine with exact and IVF search, metadata filtering, and benchmarks for recall and latency.<br/><sub>C++ · Python · FastAPI · TypeScript</sub> |
+| **[Flono](https://github.com/zaid-brk/flono)** | A macOS app for taking notes without switching apps. A global shortcut brings up floating notes, and a local SQLite index supports full-text search across your library.<br/><sub>Swift · AppKit · SQLite</sub> |
 
 ## Toolkit
 
