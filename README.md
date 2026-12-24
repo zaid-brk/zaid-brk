@@ -33,6 +33,15 @@ A C++ semantic product search engine with exact and IVF search, metadata filteri
 | Web apps | Next.js · Streamlit |
 | Native apps | SwiftUI · App Intents |
 
+## Professional experience
+
+**CANAL Engineering Services | Software Engineering Intern**
+
+Built and deployed an attendance and payroll platform supporting 400+ employees and AED 1.8M in monthly salary calculations. Reduced payroll processing from three days to approximately two hours.
+
+**Next.js · TypeScript · PostgreSQL · Supabase**  
+*Private production system*
+
 ---
 
 <div align="center">
